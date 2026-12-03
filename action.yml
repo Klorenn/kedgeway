@@ -104,7 +104,7 @@ runs:
         echo "ref=${KW_ACTION_REF:-local}" >> "${GITHUB_OUTPUT:?GITHUB_OUTPUT is required}"
         echo "version=$version" >> "$GITHUB_OUTPUT"
 
-    - uses: actions/setup-node@v4
+    - uses: actions/setup-node@v6
       with:
         node-version: 22
 
